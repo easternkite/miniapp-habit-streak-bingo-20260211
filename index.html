@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habit Streak Bingo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Habit Streak Bingo</h1>
+        <p class="subtitle">Check habits daily, build streaks, and score bingos.</p>
+      </div>
+      <div class="date" id="todayLabel"></div>
+    </header>
+
+    <section class="stats" aria-label="Stats">
+      <div class="stat">
+        <span class="stat-label">Completed Today</span>
+        <span class="stat-value" id="completedToday">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Total Bingos</span>
+        <span class="stat-value" id="totalBingos">0</span>
+      </div>
+    </section>
+
+    <section class="reward" id="rewardBanner" aria-live="polite" hidden>
+      <div class="reward-badge">Bingo!</div>
+      <div class="reward-message" id="rewardMessage"></div>
+    </section>
+
+    <section class="board" id="board" aria-label="Habit Bingo Board"></section>
+
+    <footer class="footer">
+      <button class="btn" id="resetBoard">Reset Today</button>
+      <span class="hint">Tip: streaks increment once per day when you check a habit.</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
